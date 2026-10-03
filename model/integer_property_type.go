@@ -6,5 +6,6 @@ type IntegerPropertyType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`
     Nullable bool `json:"nullable"`
+    Default int `json:"default"`
 }
 

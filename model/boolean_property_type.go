@@ -6,5 +6,6 @@ type BooleanPropertyType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`
     Nullable bool `json:"nullable"`
+    Default bool `json:"default"`
 }
 
