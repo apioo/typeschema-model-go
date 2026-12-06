@@ -1,6 +1,6 @@
 package model
 
-// Represents an ordered list of elements where every item conforms to the same schema.
+// An ordered list where all items have the same type.
 type ArrayDefinitionType struct {
     Schema *PropertyType `json:"schema"`
     Type string `json:"type"`

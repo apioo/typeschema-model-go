@@ -1,6 +1,6 @@
 package model
 
-// Represents a whole number without fractional components.
+// A whole number without a fractional part.
 type IntegerPropertyType struct {
     Type string `json:"type"`
     Deprecated bool `json:"deprecated"`

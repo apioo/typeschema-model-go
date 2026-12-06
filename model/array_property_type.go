@@ -1,6 +1,6 @@
 package model
 
-// Represents a property containing a list of items that share the same schema.
+// A property which holds an ordered list where all items have the same type.
 type ArrayPropertyType struct {
     Schema *PropertyType `json:"schema"`
     Type string `json:"type"`

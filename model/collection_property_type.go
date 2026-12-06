@@ -1,6 +1,6 @@
 package model
 
-// The abstract base type for properties that define inline collections (maps or arrays).
+// The abstract base type for map and array properties, which are declared directly at the property instead of as a separate definition.
 type CollectionPropertyType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`

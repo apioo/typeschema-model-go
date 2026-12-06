@@ -1,6 +1,6 @@
 package model
 
-// Represents an object with a fixed set of properties (such as a class or record). Supports inheritance and explicit property typing.
+// An object with a fixed set of named properties, like a class or record. Each property has its own type, and a struct can inherit properties from a parent struct.
 type StructDefinitionType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`

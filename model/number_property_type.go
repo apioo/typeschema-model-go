@@ -1,6 +1,6 @@
 package model
 
-// Represents a numeric value, including floating-point and decimal numbers.
+// A number which can have a fractional part (floating-point or decimal).
 type NumberPropertyType struct {
     Type string `json:"type"`
     Deprecated bool `json:"deprecated"`

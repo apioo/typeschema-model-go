@@ -1,6 +1,6 @@
 package model
 
-// Represents a sequence of characters, with optional formatting rules.
+// A text value, optionally with a specific format.
 type StringPropertyType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`

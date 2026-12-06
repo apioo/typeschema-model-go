@@ -1,6 +1,6 @@
 package model
 
-// Represents a generic placeholder type that is resolved at runtime or via template arguments.
+// A placeholder for a type which is not fixed yet. The concrete type is chosen through the 'template' of a reference which points to the surrounding definition.
 type GenericPropertyType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`

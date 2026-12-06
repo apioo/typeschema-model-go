@@ -1,6 +1,6 @@
 package model
 
-// Represents a boolean true or false value.
+// A boolean value: true or false.
 type BooleanPropertyType struct {
     Type string `json:"type"`
     Deprecated bool `json:"deprecated"`

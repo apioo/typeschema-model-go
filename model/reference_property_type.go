@@ -1,6 +1,6 @@
 package model
 
-// Represents a reference to a type defined in the global definitions dictionary.
+// A reference to a type which is defined under 'definitions', either in this document or in an imported one.
 type ReferencePropertyType struct {
     Deprecated bool `json:"deprecated"`
     Description string `json:"description"`
