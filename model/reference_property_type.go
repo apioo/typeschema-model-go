@@ -1,12 +1,23 @@
 package model
 
+import (
+	"encoding/json"
+)
+
 // A reference to a type which is defined under 'definitions', either in this document or in an imported one.
 type ReferencePropertyType struct {
-    Deprecated bool `json:"deprecated"`
-    Description string `json:"description"`
-    Nullable bool `json:"nullable"`
-    Type string `json:"type"`
-    Target string `json:"target"`
-    Template map[string]string `json:"template"`
+    Deprecated *bool `json:"deprecated,omitempty"`
+    Description *string `json:"description,omitempty"`
+    Nullable *bool `json:"nullable,omitempty"`
+    Target *string `json:"target,omitempty"`
+    Template map[string]string `json:"template,omitempty"`
+}
+
+func (v ReferencePropertyType) MarshalJSON() ([]byte, error) {
+	type alias ReferencePropertyType
+	return json.Marshal(struct {
+		Discriminator string `json:"type"`
+		alias
+	}{"reference", alias(v)})
 }
 
